@@ -1,0 +1,1 @@
+async function e(e,t,n){let r;try{r=await e.ready()}catch{if(n()===t)return`failed`;r=!1}let i=n();return i===t?r?`ready`:`no-sound`:i===null?`stopped`:`replaced`}export{e as t};

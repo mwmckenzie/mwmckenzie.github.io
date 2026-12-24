@@ -1,0 +1,1 @@
+function e(e){return/^[a-z]+:/i.test(e)?e:`${`/`.replace(/\/$/,``)}${e.startsWith(`/`)?e:`/${e}`}`}export{e as t};

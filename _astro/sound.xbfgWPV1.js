@@ -1,0 +1,1 @@
+var e={soundFailed:`The piano sounds did not load.`,noSound:`This browser cannot play sound.`,retry:`Try again`};export{e as t};
